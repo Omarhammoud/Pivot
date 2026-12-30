@@ -2,6 +2,8 @@
 
 A calm number-logic puzzle for phones, made in Unity 6000.7.1f1. Fill the board so that every number has exactly the links it needs.
 
+**Play it in a browser:** https://omarhammoud.github.io/Pivot/
+
 ## The rule
 
 Two orthogonal neighbours (up, down, left, right) are linked when their numbers are one apart.
@@ -39,6 +41,10 @@ Run these from Git Bash with the Unity editor closed, one at a time:
 To play the web build on a phone on the same network, use this PC's own address:
 
     node Tools/serve-web.js 192.168.x.x 8090
+
+The public version is the `gh-pages` branch, served by GitHub Pages. This makes its files from the web build, in an empty folder:
+
+    bash Tools/pages.sh <folder>
 
 Engine tests without Unity:
 
