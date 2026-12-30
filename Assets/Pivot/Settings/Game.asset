@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5c066ddf5cc8784b8820055ece90b69, type: 3}
+  m_Name: Game
+  m_EditorClassIdentifier: Pivot.Game::Pivot.Game.GameConfig
+  Rules: {fileID: 11400000, guid: 65f0b097dbdef62408959b04dc0a8156, type: 2}
+  Difficulties: {fileID: 11400000, guid: 4ff071aeea1d3d94aa425cbe903dbcb6, type: 2}
+  LightTheme: {fileID: 11400000, guid: d060ed96f83f9b44ea6127a2a52ed4dd, type: 2}
+  DarkTheme: {fileID: 11400000, guid: c352dabcfd87ae24a8b9441e5f4799de, type: 2}
+  Regular: {fileID: 12800000, guid: 064b11738cb55544ca9280111f9d1e60, type: 3}
+  SemiBold: {fileID: 12800000, guid: 4ca2f3014691ef34da749a0051b3aa49, type: 3}
+  Select: 0.12
+  Place: 0.18
+  Link: 0.22
+  Screen: 0.18
+  Wave: 0.5
+  WaveStep: 0.045
+  WinDelay: 1.1
+  EffectVolume: 0.55
+  MusicVolume: 0.22

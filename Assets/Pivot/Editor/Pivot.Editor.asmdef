@@ -1,0 +1,1 @@
+{ "name": "Pivot.Editor", "references": ["Pivot.Core","Pivot.Game","UnityEngine.UI","Unity.RenderPipelines.Core.Runtime","Unity.RenderPipelines.Universal.Runtime"], "includePlatforms": ["Editor"], "autoReferenced": true }

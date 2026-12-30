@@ -1,0 +1,1 @@
+{ "name": "Pivot.Game", "references": ["Pivot.Core","UnityEngine.UI","Unity.InputSystem","Unity.InputSystem.ForUI"], "autoReferenced": true }

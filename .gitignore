@@ -1,0 +1,26 @@
+# Made by Unity
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Data/
+/obj/
+/*.csproj
+/*.sln
+/*.slnx
+*.csproj.user
+
+# Made by the tools
+/Captures/
+/Builds/
+/Tools/**/bin/
+/Tools/**/obj/
+
+# Local copies from before a change
+/_backup*/
+/_removed*/
+
+# Editors
+/.vs/
+/.vscode/
+/.idea/
